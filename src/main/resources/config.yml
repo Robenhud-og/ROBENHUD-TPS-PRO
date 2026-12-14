@@ -1,0 +1,7 @@
+check-interval-seconds: 5
+warning-tps: 19.0
+critical-tps: 17.0
+
+ground-item-cleanup:
+  enabled: false
+  minimum-age-seconds: 300
