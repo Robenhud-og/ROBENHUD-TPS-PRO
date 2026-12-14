@@ -1,0 +1,15 @@
+name: ROBENHUD-TPS-PRO
+version: 1.0.0
+main: com.robenhud.tpspro.RobenHudTpsPro
+api-version: '26.3'
+author: ROBENHUD
+
+commands:
+  robenhud:
+    description: ROBENHUD TPS PRO
+    usage: /robenhud
+    permission: robenhud.admin
+
+permissions:
+  robenhud.admin:
+    default: op
